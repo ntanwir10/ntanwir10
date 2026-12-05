@@ -84,6 +84,7 @@ I enjoy solving engineering problems beyond the happy path, particularly around 
 | [**CodeSage**](https://codesage-docs.vercel.app) | Python/FastAPI code discovery platform with Algolia search and MCP integration |
 | [**GuardScan**](https://guardscancli.vercel.app) | Open-source, local-first security scanner and AI code-review CLI |
 | [**ShopperSprint**](https://shoppersprint.com) | Real-time product comparison app on React, Node.js, PostgreSQL, and Redis |
+| [**LocalLedger_AWS**](https://github.com/ntanwir10/LocalLedger_AWS) | Serverless AWS ledger platform with Terraform, authenticated transaction reads, and asynchronous reporting |
 
 <details>
 <summary>More projects</summary>
